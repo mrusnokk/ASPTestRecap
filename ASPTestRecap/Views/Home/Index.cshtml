@@ -1,0 +1,11 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+    @model Psc;
+}
+<form asp-action="Index" method="post">
+    <label asp-for="psc">PSC</label>
+    <input asp-for="psc" class="form-control"/>
+    <span asp-validation-for="psc" class="alert"></span>
+    <br>
+    <button action="submit" class="btn btn-primary">Check</button>
+</form>

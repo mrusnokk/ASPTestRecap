@@ -1,0 +1,25 @@
+﻿@model Zaznam;
+@{
+	Zaznam zaznam = ViewBag.content;
+}
+
+<form asp-action="Add" method="post">
+	<label asp-for="Name">Name</label>
+	<input asp-for="Name"/>
+	<span asp-validation-for="Name"></span>
+
+	<label asp-for="Psc">Psc</label>
+	<input asp-for="Psc" />
+	<span asp-validation-for="Psc"></span>
+
+	<label asp-for="Phone">Phone</label>
+	<input asp-for="Phone" />
+	<span asp-validation-for="Phone"></span>
+
+	<label asp-for="Okres">Okres</label>
+	<input asp-for="Okres" />
+	<span asp-validation-for="Okres"></span>
+
+	<button action="submit">Odeslat</button>
+
+</form>
